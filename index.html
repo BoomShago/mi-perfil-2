@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil Digital</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 300px;
+            border-top: 6px solid #b30000;
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #000;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #b30000;
+            color: white;
+            padding: 10px;
+            margin: 10px 0;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #7f0000;
+            transform: translateY(-2px);
+        }
+
+        .btn.secondary {
+            background: #000;
+        }
+
+        .btn.secondary:hover {
+            background: #222;
+        }
+
+        .btn i {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="Santiago.jpg.jpg" alt="Foto de Perfil">
+        <h1>Santiago Andres Gonzalez Hernandez</h1>
+        <p>Estudiante apasionado por la tecnología y la astronomía.</p>
+        <a href="https://github.com/BoomShago" class="btn" target="_blank">
+            <i class="fa-brands fa-github"></i> Mi GitHub
+        </a>
+        <a href="#" class="btn secondary" target="_blank">
+            <i class="fa-solid fa-envelope"></i> Correo
+        </a>
+        <a href="#" class="btn secondary" target="_blank">
+            <i class="fa-solid fa-globe"></i> Portafolio
+        </a>
+    </div>
+</body>
+</html>
